@@ -15,6 +15,7 @@ A clean, local-first reader for your own books. No store, no account, no cloud.
 - Reading screen that remembers where you stopped
 - PDF support
 - Windows and Android apps
+- Convert simple text PDFs to EPUB, fully offline
 
 ## Running
 
