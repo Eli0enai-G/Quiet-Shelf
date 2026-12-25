@@ -1,4 +1,4 @@
-# EPUB Reader
+# Quiet Shelf
 
 A clean, local-first reader for your own books. No store, no account, no cloud.
 
