@@ -1,7 +1,18 @@
-import { readFileSync } from "node:fs";
+import { lerOpfDoEpub } from "./epub.ts";
 
-const caminho = "livros/Copia -Helena - Machado de Assis/OEBPS/content.opf";
-const texto = readFileSync(caminho, "utf-8");
+const caminho = process.argv[2];
+if (caminho === undefined) {
+  console.error("Uso: node src/lerOpf.ts caminho/do/livro.epub");
+  process.exit(1);
+}
+
+let texto: string;
+try {
+  texto = lerOpfDoEpub(caminho);
+} catch (erro) {
+  console.error(`Não consegui abrir "${caminho}":`, erro instanceof Error ? erro.message : erro);
+  process.exit(1);
+}
 function textoEntre(texto: string, inicio: string, fim: string): string | undefined {
   const posicaoInicio = texto.indexOf(inicio);
   if (posicaoInicio === -1) {
