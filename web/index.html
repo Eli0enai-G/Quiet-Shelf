@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiet Shelf</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <label for="lista-capitulos">Capítulo</label>
+    <select id="lista-capitulos"></select>
+  </header>
+ 
+  <p id="aviso" role="status" hidden></p>
+ 
+  <main>
+    <p class="exemplo">Texto de exemplo: a leitura do livro real ainda não existe.</p>
+    <h1 id="titulo-capitulo"></h1>
+    <article id="texto-capitulo"></article>
+  </main>
+ 
+  <nav aria-label="Navegação entre capítulos">
+    <button id="anterior" type="button">Capítulo anterior</button>
+    <button id="proximo" type="button">Próximo capítulo</button>
+  </nav>
+ 
+  <!-- Gerados a partir dos .ts por "npm run tela". A ordem importa: leitura usa capitulos. -->
+  <script src="gerado/capitulosExemplo.js"></script>
+  <script src="gerado/leitura.js"></script>
+</body>
+</html>
+ 
