@@ -5,14 +5,16 @@
   --suave: light-dark(#5f6669, #a0a5a6);
   --linha: light-dark(#d5d4cd, #3a3e41);
 }
- 
+
 body {
   margin: 0;
   background: var(--fundo);
   color: var(--texto);
   font: 1.2rem/1.7 Georgia, serif;
 }
- 
+
+[hidden] { display: none !important; }
+
 header {
   position: sticky;
   top: 0;
@@ -23,12 +25,12 @@ header {
   background: var(--fundo);
   border-bottom: 1px solid var(--linha);
 }
- 
-header, nav, .exemplo, #aviso {
+
+header, nav, #nome-livro, #aviso {
   font-family: system-ui, sans-serif;
   font-size: 0.95rem;
 }
- 
+
 select, button {
   font: inherit;
   color: inherit;
@@ -37,25 +39,27 @@ select, button {
   border-radius: 6px;
   padding: 0.5rem 0.8rem;
 }
- 
+
 select { min-width: 0; flex: 0 1 20rem; }
 option { background: var(--fundo); }
 button:disabled { opacity: 0.4; }
- 
+
 main, nav, #aviso {
   max-width: 34rem;
   margin: 0 auto;
   padding: 1.25rem;
 }
- 
+
 h1 { font-size: 1.8rem; line-height: 1.25; }
-article p { margin: 0 0 1.2em; }
-.exemplo { color: var(--suave); }
- 
+article > * { margin: 0 0 1.2em; }
+article h1, article h2, article h3 { line-height: 1.25; }
+article img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+article pre, article table { display: block; overflow-x: auto; }
+#nome-livro { color: var(--suave); }
+
 nav {
   display: flex;
   justify-content: space-between;
   gap: 0.75rem;
   padding-bottom: 4rem;
 }
- 
